@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+body {
+  @apply bg-ink-50 text-ink-700 font-sans antialiased;
+}
+
+.dark body {
+  @apply bg-ink-950 text-ink-200;
+}
+
+.card {
+  @apply bg-white border border-ink-200 rounded-2xl shadow-card;
+}
+.dark .card {
+  @apply bg-ink-900 border-ink-800;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm font-medium
+         border border-ink-200 bg-white hover:bg-ink-100 transition;
+}
+.dark .btn {
+  @apply border-ink-700 bg-ink-900 hover:bg-ink-800 text-ink-100;
+}
+
+.btn-primary {
+  @apply bg-accent hover:bg-accent/90 text-white border-transparent;
+}
+.dark .btn-primary {
+  @apply bg-accent hover:bg-accent/90 text-white border-transparent;
+}
+
+.chip {
+  @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium
+         bg-ink-100 text-ink-600;
+}
+.dark .chip {
+  @apply bg-ink-800 text-ink-300;
+}
